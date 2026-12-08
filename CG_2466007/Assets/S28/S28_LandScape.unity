@@ -6488,6 +6488,10 @@ PrefabInstance:
       propertyPath: m_BackGroundColor.r
       value: 0.33161268
       objectReference: {fileID: 0}
+    - target: {fileID: 6154727589389619032, guid: 4b12aae16eea9f248954fc87460f89f4, type: 3}
+      propertyPath: m_RenderPostProcessing
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 6596361647305431668, guid: 4b12aae16eea9f248954fc87460f89f4, type: 3}
       propertyPath: m_Name
       value: Player
